@@ -1,0 +1,12 @@
+{
+  "name": "kochess",
+  "version": "1.0.0",
+  "description": "Customizable chess game with RPG progression — No Game No Life style",
+  "scripts": {
+    "start": "bun run server.js",
+    "dev": "bun --watch server.js"
+  },
+  "dependencies": {
+    "stockfish": "^16.0.0"
+  }
+}

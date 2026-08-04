@@ -1,0 +1,15 @@
+{
+  "lockfileVersion": 1,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "kochess",
+      "dependencies": {
+        "stockfish": "^16.0.0",
+      },
+    },
+  },
+  "packages": {
+    "stockfish": ["stockfish@16.0.0", "", { "bin": { "stockfishjs": "stockfishjs" } }, "sha512-uu4AqsE2x0tD+SsYzZy4UtqeH4U9zDi1V8loDFDbMwCtvumGXF9j81Pg1ZmIkUgZhwQqPxQAv8IN5oy6hZa7Bw=="],
+  }
+}
